@@ -34,8 +34,26 @@ NeuralCanvas is a Deep Learning project that implements **Neural Style Transfer 
 - Iterations: 500
 
 ## Project Files
-- `NeuralCanvas.ipynb` – Project source code and implementation.
-- `images/` – Input images and generated output images.
+- `Neural_Canvas.ipynb` – Project source code and implementation.
+- `images/` – Contains input images, preprocessed images, generated output images and loss graphs.
+
+## Repository Structure
+
+```text
+NeuralCanvas-Neural-Style-Transfer/
+│
+├── images/
+│   ├── final_output.png
+│   ├── input_images.png
+│   ├── loss_graphs.png
+│   ├── mountain.jpg
+│   ├── nst_result.png
+│   ├── preprocessed_images.png
+│   └── style_image.jpg
+│
+├── Neural_Canvas.ipynb
+└── README.md
+```
 
 ## Expected Output
 The system generates an artistic image by preserving the main structure of the content image while applying textures, colours and patterns from the style image.
@@ -47,7 +65,7 @@ The system generates an artistic image by preserving the main structure of the c
 - Creative Image Editing
 
 ## Conclusion
-This project demonstrates the application of deep learning in artistic image processing using Neural Style Transfer and pretrained VGG-19.
+This project demonstrates the application of deep learning in artistic image processing using Neural Style Transfer and a pretrained VGG-19 model.
 
 ---
 **Project Title:** NEURALCANVAS – DEEP LEARNING FOR ARTISTIC IMAGE PROCESSING
